@@ -1,0 +1,31 @@
+{
+ "id": "w163",
+ "repo": "honamikoetsu-no-wakakan-shikishi-shojo",
+ "repository": "https://github.com/boku-kai/honamikoetsu-no-wakakan-shikishi-shojo",
+ "title": "本阿弥光悦の和歌巻・色紙・書状",
+ "writer": "本阿弥光悦",
+ "script": "",
+ "era": "江戸初期",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Tawaraya_S%C5%8Dtatsu_-_Poem-Card_from_the_Shinkokin_wakashu_(New_Collection_of_Japanese_Poems_from_-_1966.118_-_Cleveland_Museum_of_Art.tif",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Tawaraya_S%C5%8Dtatsu_-_Poem-Card_from_the_Shinkokin_wakashu_%28New_Collection_of_Japanese_Poems_from_-_1966.118_-_Cleveland_Museum_of_Art.tif",
+   "width": 29000,
+   "height": 1967,
+   "license": "CC0",
+   "artist": "Tawaraya Sōtatsu",
+   "credit": "https://clevelandart.org/art/1966.118",
+   "description": "Hon’ami Koetsu was a Japanese craftsman, potter, lacquerer, and calligrapher whose work is generally considered to have inspired the founding of the Rimpa school of painting. Tawaraya Sotatsu was a Japanese artist who co-founded the Rimpa school. He began his career as a fan painter in Kyoto and lat",
+   "date": "early 1600s"
+  }
+ ],
+ "books": []
+}
